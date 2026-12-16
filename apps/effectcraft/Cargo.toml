@@ -42,7 +42,7 @@ winresource = "0.1"
 # Keep the control channel responsive when the window is covered (App Nap / occlusion throttling).
 objc2-foundation = { version = "0.3", default-features = false, features = ["std", "NSProcessInfo", "NSString", "NSObject"] }
 # The native menu bar (NSMenu). MIT OR Apache-2.0; macOS only, never in the web build.
-muda = { version = "0.21", default-features = false }
+muda = { version = "0.22", default-features = false }
 objc2 = "0.6"
 # NSApplication hide / hide others / show all, and the pasteboard for Edit ▸ Paste in text fields.
 objc2-app-kit = { version = "0.3", default-features = false, features = ["std", "NSApplication", "NSResponder", "NSPasteboard"] }
@@ -50,7 +50,7 @@ objc2-app-kit = { version = "0.3", default-features = false, features = ["std", 
 # kAEOpenDocuments Apple event, which winit 0.30 doesn't handle. This audited crate (also used by
 # PhotoCraft and PdfCraft) registers the handler (Objective-C interop needs unsafe, which our
 # workspace forbids) behind a safe API. Pinned exactly: review the diff before bumping.
-fmv-macos-events = "=0.1.0"
+fmv-macos-events = "=0.2.0"
 
 [target.'cfg(windows)'.dependencies]
 craft-update = { workspace = true }
