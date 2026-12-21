@@ -142,6 +142,10 @@ pub fn android_main(android: AndroidApp) {
                 session.config = Some(std::sync::Arc::new(effectcraft_engine::config::DirConfig::new(dir)));
             }
             session.load_settings();
+            // The desktop layout needs more room than a phone offers at 100 %.
+            if session.prefs.appearance.ui_scale == 100 {
+                session.prefs.appearance.ui_scale = 65;
+            }
             let mut app = EffectcraftApp::new(session);
             app.set_gpu_failure_bridge(gpu_failures);
             log::info!("app created");

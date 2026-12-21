@@ -30,6 +30,7 @@ log = { workspace = true }
 [package.metadata.android]
 package = "ai.storyteller.effectcraft"
 apk_name = "EffectCraft"
+resources = "res"
 build_targets = ["aarch64-linux-android", "armv7-linux-androideabi"]
 
 [package.metadata.android.sdk]
@@ -38,8 +39,11 @@ target_sdk_version = 34
 
 [package.metadata.android.application]
 label = "EffectCraft"
+icon = "@mipmap/ic_launcher"
+theme = "@android:style/Theme.DeviceDefault.NoActionBar.Fullscreen"
 
 [package.metadata.android.application.activity]
+orientation = "sensorLandscape"
 config_changes = "orientation|keyboardHidden|keyboard|screenSize|smallestScreenSize|screenLayout|uiMode|density"
 
 # wgpu needs Vulkan.
